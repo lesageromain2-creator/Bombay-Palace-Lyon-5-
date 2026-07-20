@@ -1,0 +1,58 @@
+{
+  "buffet": {
+    "title": "Le buffet à volonté",
+    "subtitle": "La formule signature de la maison — qualité avant quantité, renouvelé chaque service.",
+    "formules": [
+      { "nom": "Midi en semaine", "detail": "Lundi au vendredi", "prix": "14,90 €" },
+      { "nom": "Midi le week-end", "detail": "Samedi & dimanche", "prix": "17,00 €" },
+      { "nom": "Le soir", "detail": "Tous les soirs", "prix": "20,90 €" },
+      { "nom": "Enfant", "detail": "Moins de 10 ans", "prix": "9,00 €" }
+    ],
+    "note": "Prix constatés — susceptibles d'évoluer. Confirmez au 04 72 77 56 56."
+  },
+  "categories": [
+    {
+      "id": "entrees",
+      "nom": "Entrées & croustillants",
+      "plats": [
+        { "nom": "Samoussas", "desc": "Chaussons croustillants aux légumes ou à la viande" },
+        { "nom": "Beignets d'aubergine", "desc": "Aubergine frite, panure épicée" },
+        { "nom": "Raïta", "desc": "Yaourt frais, concombre et épices douces" }
+      ]
+    },
+    {
+      "id": "tandoor",
+      "nom": "Du four Tandoor",
+      "plats": [
+        { "nom": "Poulet Tandoori", "desc": "Mariné au yaourt et aux épices, cuit au four d'argile" },
+        { "nom": "Naan & Cheese Naan", "desc": "Pain indien moelleux, nature ou au fromage" }
+      ]
+    },
+    {
+      "id": "plats",
+      "nom": "Plats mijotés",
+      "plats": [
+        { "nom": "Poulet Tikka Massala", "desc": "Sauce onctueuse tomate & épices, couleur homard" },
+        { "nom": "Palak Paneer", "desc": "Épinards à la crème et fromage indien" },
+        { "nom": "Korma de dinde", "desc": "Curry doux à la crème et aux amandes" },
+        { "nom": "Chana Masala", "desc": "Pois chiches mijotés à la tomate et au citron" },
+        { "nom": "Dall", "desc": "Lentilles à l'indienne, épices et coriandre" }
+      ]
+    },
+    {
+      "id": "riz",
+      "nom": "Riz",
+      "plats": [
+        { "nom": "Riz Basmati", "desc": "Riz parfumé, grain long" },
+        { "nom": "Biryani", "desc": "Riz basmati sauté aux épices et aromates" }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nom": "Desserts",
+      "plats": [
+        { "nom": "Gulab Jamun", "desc": "Beignets moelleux au sirop parfumé" }
+      ]
+    }
+  ]
+}

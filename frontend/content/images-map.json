@@ -1,0 +1,45 @@
+{
+  "hero": {
+    "src": "/images/gallery-official-04.png",
+    "alt": "Poulet tandoori grillé aux épices — Bombay Palace Lyon",
+    "width": 1200,
+    "height": 760
+  },
+  "about": {
+    "src": "/images/guru-08.jpg",
+    "alt": "Salle du restaurant Bombay Palace, décor traditionnel indien",
+    "width": 1000,
+    "height": 750
+  },
+  "signature": [
+    { "src": "/images/gallery-official-01.png", "alt": "Thali indien — chapati, curry de poulet, dhal et accompagnements" },
+    { "src": "/images/gallery-official-05.png", "alt": "Biryani au riz basmati parfumé" },
+    { "src": "/images/gallery-official-06.png", "alt": "Samoussas croustillants" },
+    { "src": "/images/gallery-official-07.png", "alt": "Chana masala — pois chiches à la tomate et citron" },
+    { "src": "/images/gallery-official-02.png", "alt": "Dhal, riz, naan et curry sur feuille de bananier" },
+    { "src": "/images/gallery-official-03.png", "alt": "Thali complet aux multiples currys" }
+  ],
+  "gallery": [
+    { "src": "/images/gallery-official-04.png", "alt": "Poulet tandoori grillé", "cat": "Plats" },
+    { "src": "/images/gallery-official-01.png", "alt": "Thali indien complet", "cat": "Plats" },
+    { "src": "/images/gallery-official-05.png", "alt": "Biryani basmati", "cat": "Plats" },
+    { "src": "/images/gallery-official-06.png", "alt": "Samoussas", "cat": "Entrées" },
+    { "src": "/images/gallery-official-07.png", "alt": "Chana masala", "cat": "Plats" },
+    { "src": "/images/gallery-official-02.png", "alt": "Dhal, naan et currys", "cat": "Plats" },
+    { "src": "/images/gallery-official-03.png", "alt": "Thali aux currys", "cat": "Plats" },
+    { "src": "/images/guru-01.jpg", "alt": "Assortiment de plats du buffet", "cat": "Buffet" },
+    { "src": "/images/guru-02.jpg", "alt": "Spécialités indiennes", "cat": "Plats" },
+    { "src": "/images/guru-06.jpg", "alt": "Buffet à volonté", "cat": "Buffet" },
+    { "src": "/images/guru-07.jpg", "alt": "Curry maison", "cat": "Plats" },
+    { "src": "/images/guru-10.jpg", "alt": "Plat indien épicé", "cat": "Plats" },
+    { "src": "/images/guru-11.jpg", "alt": "Spécialité de la maison", "cat": "Plats" },
+    { "src": "/images/guru-12.jpg", "alt": "Assiette du buffet", "cat": "Buffet" },
+    { "src": "/images/guru-13.jpg", "alt": "Cuisine indienne", "cat": "Plats" },
+    { "src": "/images/guru-03.jpg", "alt": "Salle du restaurant", "cat": "Ambiance" },
+    { "src": "/images/guru-05.jpg", "alt": "Décor traditionnel", "cat": "Ambiance" },
+    { "src": "/images/guru-08.jpg", "alt": "Salle et tables dressées", "cat": "Ambiance" },
+    { "src": "/images/guru-14.jpg", "alt": "Intérieur chaleureux", "cat": "Ambiance" },
+    { "src": "/images/guru-04.jpg", "alt": "Détail de décoration indienne", "cat": "Ambiance" },
+    { "src": "/images/guru-09.jpg", "alt": "Façade et devanture rue Bellièvre, Lyon 5", "cat": "Ambiance" }
+  ]
+}

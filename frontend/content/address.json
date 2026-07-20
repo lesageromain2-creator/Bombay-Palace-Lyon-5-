@@ -1,0 +1,20 @@
+{
+  "name": "Bombay Palace",
+  "address": "1 rue Bellièvre, 69005 Lyon",
+  "quartier": "Saint-Georges — Vieux Lyon (5e)",
+  "lat": 45.7561,
+  "lng": 4.8236,
+  "mapsQuery": "Bombay Palace, 1 rue Bellièvre, 69005 Lyon",
+  "phone": "04 72 77 56 56",
+  "phoneIntl": "+33472775656",
+  "transport": "Métro D — Vieux Lyon · Funiculaire Saint-Just / Saint-Georges à proximité",
+  "hours": {
+    "lundi": "12:00–15:00, 19:00–23:00",
+    "mardi": "Fermé",
+    "mercredi": "12:00–15:00, 19:00–23:00",
+    "jeudi": "12:00–15:00, 19:00–23:00",
+    "vendredi": "12:00–15:00, 19:00–23:00",
+    "samedi": "12:00–15:00, 19:00–23:00",
+    "dimanche": "12:00–15:00, 19:00–23:00"
+  }
+}

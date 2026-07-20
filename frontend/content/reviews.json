@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Sabrina M.",
+    "role": "Cliente fidèle",
+    "text": "J'y viens depuis des années et jamais déçue ! Nourriture savoureuse et le personnel d'une gentillesse incroyable ! Foncez !",
+    "rating": 5,
+    "date": "2026-05-01",
+    "source": "Google"
+  },
+  {
+    "name": "Christophe J.",
+    "role": "Client",
+    "text": "Très bon rapport qualité prix. Restaurant très propre, buffet bien garni et personnel très accueillant.",
+    "rating": 5,
+    "date": "2026-04-14",
+    "source": "Google"
+  },
+  {
+    "name": "Catherine A.",
+    "role": "Sortie en famille",
+    "text": "Restaurant calme, le personnel est serviable et accueillant, les plats proposés sont savoureux. Une belle sortie en famille.",
+    "rating": 4,
+    "date": "2026-05-19",
+    "source": "Google"
+  },
+  {
+    "name": "Amal K.",
+    "role": "Client",
+    "text": "Excellent restaurant, de la qualité et de la fraîcheur.",
+    "rating": 5,
+    "date": "2026-04-23",
+    "source": "Google"
+  },
+  {
+    "name": "Yannick S.",
+    "role": "Client",
+    "text": "Qualité et calme, je recommande.",
+    "rating": 5,
+    "date": "2026-05-15",
+    "source": "Google"
+  }
+]

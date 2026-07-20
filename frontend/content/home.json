@@ -1,0 +1,34 @@
+{
+  "hero": {
+    "kicker": "Restaurant indien · Lyon 5e",
+    "title": "Bombay Palace",
+    "subtitle": "Le buffet indien à volonté, servi dans un décor de palais — au cœur du Vieux Lyon.",
+    "ctaPrimary": { "label": "Réserver une table", "href": "/reservation" },
+    "ctaSecondary": { "label": "Voir le buffet", "href": "/menu" }
+  },
+  "stats": [
+    { "value": 4.3, "suffix": "/5", "label": "Note Google", "decimals": 1 },
+    { "value": 1360, "suffix": "+", "label": "Avis clients", "decimals": 0 },
+    { "value": 14.9, "prefix": "dès ", "suffix": " €", "label": "Buffet du midi", "decimals": 1 },
+    { "value": 100, "suffix": "%", "label": "Fait maison", "decimals": 0 }
+  ],
+  "about": {
+    "kicker": "La maison",
+    "title": "Un voyage en Inde, rue Bellièvre",
+    "paragraphs": [
+      "Depuis des années, le Bombay Palace fait découvrir aux Lyonnais les saveurs authentiques de l'Inde et du Pakistan. À la carte ou au buffet à volonté, la maison mise sur la qualité avant la quantité.",
+      "Currys mijotés, viandes du four tandoor, pains naan tout juste sortis, riz basmati parfumé : chaque plat est préparé maison, dans un décor traditionnel chaleureux — jusqu'au palmier d'intérieur qui a fait sa réputation."
+    ]
+  },
+  "features": [
+    { "icon": "Flame", "title": "Four Tandoor", "text": "Viandes marinées et naans cuits dans le four d'argile traditionnel." },
+    { "icon": "UtensilsCrossed", "title": "Buffet à volonté", "text": "Un large choix de currys, entrées et desserts, renouvelé à chaque service." },
+    { "icon": "Leaf", "title": "Options végétariennes", "text": "Palak paneer, dhal, chana masala : la cuisine veggie a toute sa place." },
+    { "icon": "Heart", "title": "Accueil familial", "text": "Un service attentionné, reconnu par plus de 1 300 clients." }
+  ],
+  "buffetTeaser": {
+    "kicker": "La formule signature",
+    "title": "Le buffet à volonté",
+    "text": "Qualité avant quantité : plats chauds, entrées croustillantes et desserts, à volonté midi et soir."
+  }
+}

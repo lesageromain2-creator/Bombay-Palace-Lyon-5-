@@ -1,0 +1,21 @@
+SITE: Bombay Palace — Restaurant indien & buffet à volonté (Lyon 5)
+SLUG: bombay-palace-lyon
+STACK: Next.js 14 + TypeScript + Tailwind + anime.js v4 + Framer Motion
+DA: maroon royal / safran / or marigold / paon — Marcellus + Mukta
+
+CHECKLIST QA
+[x] Données réelles scrapées (site officiel, Uniiti, Google, RestaurantGuru)
+[x] 21 photos récupérées et catégorisées (public/images)
+[x] Contenus 100% réels (aucun texte/prix inventé)
+[x] Pages : accueil, menu/buffet, galerie, réservation, contact
+[x] Animations anime.js v4 (hero, compteurs, carrousel) + Framer Motion
+[x] Google Maps intégré (iframe + itinéraire)
+[x] SEO : metadata par page, OpenGraph, Schema.org Restaurant, sitemap, robots
+[x] Responsive (mobile-first) + navbar sticky sur hero sombre (text-white)
+[x] npm install OK · npm run build OK (10/10 pages statiques, 0 erreur)
+
+À VALIDER AVANT PROD
+[ ] Droits photos agrégateur (guru-*.jpg) — remplacer par HD fournies par le resto
+[ ] Coordonnées GPS exactes (content/address.json)
+[ ] Branchement backend réservation (Express + Resend)
+[ ] Push GitHub (attente compte/URL) + déploiement Vercel

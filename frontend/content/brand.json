@@ -1,0 +1,38 @@
+{
+  "name": "Bombay Palace",
+  "legalName": "Bombay Palace — Restaurant Indien",
+  "slug": "bombay-palace-lyon",
+  "sector": "restauration",
+  "cuisine": "Indienne & pakistanaise",
+  "template": "template-restaurant",
+  "style": "style-palace-epices",
+  "layout": "hero-fullscreen",
+  "tone": "chaleureux-authentique-raffine",
+  "ecommerce": false,
+  "ville": "Lyon 5e",
+  "tagline": "Le buffet indien à volonté, dans un décor de palais",
+  "primaryColor": "#7A1B25",
+  "secondaryColor": "#E2952A",
+  "accentColor": "#D4A93A",
+  "backgroundColor": "#FBF3E7",
+  "textColor": "#24140E",
+  "fontHeading": "Marcellus",
+  "fontBody": "Mukta",
+  "rating": 4.3,
+  "reviewCount": 1360,
+  "contact": {
+    "phone": "04 72 77 56 56",
+    "phoneIntl": "+33472775656",
+    "address": "1 rue Bellièvre, 69005 Lyon",
+    "hours": "Lun 12h-15h / 19h-23h · Mar fermé · Mer-Dim 12h-15h / 19h-23h"
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/bombay_palace_lyon/",
+    "facebook": "https://web.facebook.com/lebombaypalace/",
+    "website": "https://bombay-palace-lyon.com"
+  },
+  "images": {
+    "hero": "/images/gallery-official-04.png",
+    "about": "/images/guru-08.jpg"
+  }
+}
