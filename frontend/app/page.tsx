@@ -4,14 +4,13 @@ import { Flame, UtensilsCrossed, Leaf, Heart, ArrowRight } from "lucide-react";
 import HeroAnime from "@/components/HeroAnime";
 import StatsCounter from "@/components/StatsCounter";
 import BuffetPricing from "@/components/BuffetPricing";
-import ReviewsCarousel from "@/components/ReviewsCarousel";
+import CommunitySection from "@/components/CommunitySection";
 import GalleryCarousel from "@/components/GalleryCarousel";
 import MapSection from "@/components/MapSection";
 import Reveal from "@/components/Reveal";
 
 import home from "@/content/home.json";
 import brand from "@/content/brand.json";
-import reviews from "@/content/reviews.json";
 import imagesMap from "@/content/images-map.json";
 
 const ICONS = { Flame, UtensilsCrossed, Leaf, Heart } as const;
@@ -93,7 +92,7 @@ export default function HomePage() {
 
       <BuffetPricing />
 
-      <ReviewsCarousel reviews={reviews} rating={brand.rating} count={brand.reviewCount} />
+      <CommunitySection />
 
       <MapSection />
 

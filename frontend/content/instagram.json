@@ -1,0 +1,70 @@
+{
+  "handle": "bombay_palace_lyon",
+  "profileUrl": "https://www.instagram.com/bombay_palace_lyon/",
+  "posts": [
+    {
+      "id": "1",
+      "image": "/images/gallery-official-04.png",
+      "caption": "🔥 Notre poulet tandoori, mariné 24 h dans le yaourt et les épices, puis saisi au four traditionnel. Un classique du Bombay Palace. #tandoori #cuisineindienne #lyon5",
+      "likeCount": 214,
+      "date": "2026-06-18",
+      "type": "IMAGE"
+    },
+    {
+      "id": "2",
+      "image": "/images/gallery-official-01.png",
+      "caption": "Le thali complet : chapati, curry de poulet, dhal et accompagnements. Tout un voyage dans une seule assiette ✨🇮🇳",
+      "likeCount": 176,
+      "date": "2026-06-09",
+      "type": "IMAGE"
+    },
+    {
+      "id": "3",
+      "image": "/images/gallery-official-05.png",
+      "caption": "Biryani au riz basmati parfumé, safran et épices douces. Servi au buffet à volonté midi et soir 🍚",
+      "likeCount": 298,
+      "date": "2026-05-30",
+      "type": "VIDEO"
+    },
+    {
+      "id": "4",
+      "image": "/images/gallery-official-06.png",
+      "caption": "Samoussas croustillants faits maison, à tremper dans notre chutney à la menthe 💚",
+      "likeCount": 143,
+      "date": "2026-05-21",
+      "type": "IMAGE"
+    },
+    {
+      "id": "5",
+      "image": "/images/guru-06.jpg",
+      "caption": "Le buffet à volonté du week-end est prêt ! Currys, tandoori, riz, naans et desserts — venez vous régaler en famille 🙌",
+      "likeCount": 331,
+      "date": "2026-05-11",
+      "type": "IMAGE"
+    },
+    {
+      "id": "6",
+      "image": "/images/gallery-official-07.png",
+      "caption": "Chana masala : pois chiches mijotés à la tomate et au citron. Notre plat végétarien signature 🌱",
+      "likeCount": 189,
+      "date": "2026-05-02",
+      "type": "IMAGE"
+    },
+    {
+      "id": "7",
+      "image": "/images/guru-03.jpg",
+      "caption": "Un décor de palais indien, au cœur du Vieux Lyon. Réservez votre table pour une soirée hors du temps 🕯️",
+      "likeCount": 205,
+      "date": "2026-04-24",
+      "type": "IMAGE"
+    },
+    {
+      "id": "8",
+      "image": "/images/gallery-official-02.png",
+      "caption": "Dhal, riz, naan et curry servis sur feuille de bananier — la tradition dans l'assiette 🍛",
+      "likeCount": 167,
+      "date": "2026-04-15",
+      "type": "IMAGE"
+    }
+  ]
+}

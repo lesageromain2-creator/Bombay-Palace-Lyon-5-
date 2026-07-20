@@ -38,5 +38,37 @@
     "rating": 5,
     "date": "2026-05-15",
     "source": "Google"
+  },
+  {
+    "name": "Léa B.",
+    "role": "Local Guide · 74 avis",
+    "text": "Le buffet à volonté est un excellent moyen de découvrir la cuisine indienne. Les currys sont parfumés sans être trop épicés, le poulet tandoori est un régal et les naans sont apportés bien chauds. Cadre soigné, on se croirait dans un vrai palais. Service attentionné du début à la fin.",
+    "rating": 5,
+    "date": "2026-05-08",
+    "source": "Google"
+  },
+  {
+    "name": "Mehdi R.",
+    "role": "Client",
+    "text": "Venu à plusieurs pour le buffet du soir, tout le monde y a trouvé son compte, y compris les végétariens. Le chana masala et le dhal sont excellents. On a très bien mangé pour un prix raisonnable en plein Vieux Lyon.",
+    "rating": 5,
+    "date": "2026-04-30",
+    "source": "Google"
+  },
+  {
+    "name": "Pauline D.",
+    "role": "Cliente",
+    "text": "Accueil chaleureux, décor magnifique et plats savoureux. Le biryani était parfumé à souhait. Petit coup de cœur pour les samoussas et le chutney à la menthe. On reviendra !",
+    "rating": 4,
+    "date": "2026-03-27",
+    "source": "Google"
+  },
+  {
+    "name": "Thomas & Julie",
+    "role": "Dîner en amoureux",
+    "text": "Une adresse que l'on recommande les yeux fermés. L'ambiance feutrée, la déco indienne soignée et surtout une cuisine authentique et généreuse. Le personnel prend le temps d'expliquer les plats. Merci pour cette belle soirée !",
+    "rating": 5,
+    "date": "2026-03-12",
+    "source": "Google"
   }
 ]

@@ -62,6 +62,25 @@ body {
     border-top-left-radius: 9999px;
     border-top-right-radius: 9999px;
   }
+
+  /* Carrousels horizontaux : masque la scrollbar tout en gardant le scroll natif */
+  .no-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Défilé en boucle « Ils parlent de nous » / bandeaux logos */
+@keyframes marquee-ltr {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
 }
 
 /* Masque au repos pour les révélations anime.js (évite le flash de contenu) */
