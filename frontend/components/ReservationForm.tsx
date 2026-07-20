@@ -5,8 +5,6 @@ import { motion } from "framer-motion";
 import { CheckCircle2, Phone } from "lucide-react";
 import brand from "@/content/brand.json";
 
-const API = process.env.NEXT_PUBLIC_API_URL;
-
 export default function ReservationForm() {
   const [sent, setSent] = useState(false);
   const [loading, setLoading] = useState(false);
@@ -20,15 +18,12 @@ export default function ReservationForm() {
     const data = Object.fromEntries(new FormData(form).entries());
 
     try {
-      if (API) {
-        const res = await fetch(`${API}/api/reservations`, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(data),
-        });
-        if (!res.ok) throw new Error("bad response");
-      }
-      // Sans backend configuré, on confirme localement (demande à rappeler).
+      const res = await fetch("/api/reservations", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data),
+      });
+      if (!res.ok) throw new Error("bad response");
       setSent(true);
       form.reset();
     } catch {

@@ -50,11 +50,16 @@ Tout le contenu (textes, prix, avis, coordonnées) vit dans `content/*.json` —
 
 > ⚠️ **À valider avant mise en ligne** : confirmer avec le propriétaire les droits sur les photos issues d'agrégateurs (`guru-*`). Idéalement, les remplacer par des photos HD fournies par le restaurant. Vérifier également les coordonnées GPS (`content/address.json`).
 
-## Réservation / contact
+## Réservation
 
-Le formulaire (`components/ReservationForm.tsx`) poste sur `NEXT_PUBLIC_API_URL/api/reservations`
-si l'API est configurée, sinon affiche une confirmation locale invitant à appeler.
-→ **TODO** : brancher le backend Express (Resend pour l'email de confirmation).
+Le formulaire poste sur la **route API interne** `app/api/reservations/route.ts` (serverless,
+déployée sur Vercel — pas de backend séparé) :
+
+1. Enregistre la demande dans **Supabase** (table `reservations`, voir `../supabase/schema.sql`).
+2. Envoie un email de notification au restaurant via **Resend**.
+
+Si les variables d'env ne sont pas définies (ex. local), la route confirme quand même la demande
+côté UX. Variables requises en prod : voir `.env.example` (Supabase + Resend).
 
 ## Déploiement
 
